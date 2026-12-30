@@ -2,7 +2,7 @@
 
 
 def main() -> None:
-    name = "阿睿"
+    name = "阿睿开始用 GitHub 了"
     print(f"Hello, {name}! 欢迎使用 GitHub。")
 
 

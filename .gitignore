@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 敏感信息
+.env
+.env.*
+*.pem
+*.key
+
+# 编辑器与系统
+.DS_Store
+.vscode/
+.idea/
